@@ -1,0 +1,48 @@
+{
+  "version": "2.0.42",
+  "date": "2026-12-27",
+  "highlights": [
+    "Room themes: Sapphire Hall, Sakura Terrace, Enchanted Forest, Lantern Night and Haunted Gate",
+    "Entrances: a new ribbon look when someone enters the room",
+    "New Friends and Visitors page with swipe, search and new visitor notices",
+    "Home: new round tiles, a clean white background and the Leaderboard cards at the top",
+    "Online Users: a clean list that shows where everyone is, with a small lock for locked rooms",
+    "Inventory: a new look, and every item opens in a preview",
+    "Notifications: many messages from one person stay in one banner",
+    "Invite a friend and get 5,000 wolf coins",
+    "A new popup at the end of every game",
+    "Chowk Cricket: turn single sounds off, and everybody in the lobby can invite friends",
+    "PK: seats without the coloured ring",
+    "Updates: Mewolf restarts only when you tap Restart",
+    "More fixes and improvements"
+  ],
+  "apk": {
+    "version": "2.0.42",
+    "min": "2.0.41"
+  },
+  "history": [
+    {
+      "version": "2.0.41",
+      "date": "2026-12-27",
+      "highlights": [
+        "New game: Chowk Cricket! Street cricket, 2 vs 2 or 4 vs 4, free or for wolf coins",
+        "Mewolf has a new home. Please log in once with Google or your mobile number",
+        "Your friends, rooms, families, frames and items are all here",
+        "Charms, levels and rankings started fresh on 26 December",
+        "New login page and app icon, and the OTP fills in by itself",
+        "Chats: Duggu stickers, a new message box, and voice notes that play every time",
+        "Chats: Delete for me or for everyone, photos that open once, and a chat always opens at the latest message",
+        "New frames and entrances go on by themselves. Equip or Unequip with one tap in the Inventory",
+        "Notifications: messages from one person come together in one row",
+        "Find people by name or user ID in Room Users and invite lists",
+        "Auction: the top 3 bidders are shown under the seat",
+        "Combo for gifts from your Package",
+        "Video rooms: full screen on its side with the chat on top, and a new YouTube search",
+        "Jackaroo: a 5 can send your own stone home, a hand that cannot move is thrown at once, and bots no longer get stuck",
+        "Family: a new Home tab",
+        "Frames and tags always move, tags show at once, and the mic stays on when you leave the screen",
+        "More fixes and improvements"
+      ]
+    }
+  ]
+}

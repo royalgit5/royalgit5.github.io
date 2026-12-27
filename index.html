@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mewolf: voice party rooms and games for Android</title>
+<meta name="description" content="Join live voice rooms, play Chess, Carrom, Jackaroo and more with friends. Download the Mewolf Android app, free.">
+<meta name="theme-color" content="#170a2e">
+<link rel="icon" href="img/app_logo.webp">
+<style>
+:root{--ink:#170a2e;--raise:#24123f;--line:#43296a;--text:#f6f1ff;--soft:#c3b3dd;--violet:#8b2bff;--sun:#ffd23f}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:var(--ink)}
+body{margin:0;background:var(--ink);color:var(--text);font:400 17px/1.55 Roboto,"Segoe UI",system-ui,sans-serif;-webkit-text-size-adjust:100%}
+img{display:block;max-width:100%}
+h1,h2,p,ul,ol,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-left)) }
+h1{font-size:clamp(38px,6.4vw,68px);line-height:1.04;font-weight:800;letter-spacing:-.028em;text-wrap:balance}
+h2{font-size:clamp(27px,3.6vw,38px);line-height:1.15;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:8px}
+
+header .wrap{display:flex;align-items:center;gap:12px;padding-top:18px;padding-bottom:18px;font-weight:800;font-size:21px;letter-spacing:-.01em}
+header img{width:42px;height:42px}
+
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;align-items:center;padding-top:26px;padding-bottom:84px}
+.lead{margin-top:20px;max-width:32em;color:var(--soft);font-size:19px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:62px;padding:0 30px;border-radius:18px;background:var(--sun);color:#221100;font-weight:800;font-size:20px;text-decoration:none;box-shadow:0 5px 0 #b98a00;transition:transform .12s,box-shadow .12s}
+.btn:hover{background:#ffdb66}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #b98a00}
+.btn svg{width:24px;height:24px;flex:none}
+.get{margin-top:34px}
+.note{margin-top:16px;color:var(--soft);font-size:15px}
+.soon{display:none;margin-top:34px;padding:18px 22px;border-radius:18px;background:var(--raise);font-weight:700}
+.ios .get{display:none}.ios .soon{display:block}
+
+/* The room: one of the app's own themes, with seats that light up when someone speaks. */
+.room{position:relative;width:min(100%,370px);margin:0 auto}
+.stage{position:relative;aspect-ratio:3/4;border-radius:34px;overflow:hidden;background:#0b0616;box-shadow:0 0 0 1px var(--line),0 40px 80px -30px #000}
+.stage>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0;opacity:0;transition:opacity .5s}
+.stage>img.on{opacity:1}
+.seats{position:absolute;inset:auto 0 9%;display:grid;grid-template-columns:repeat(4,1fr);gap:22px 0;justify-items:center;padding:0 14px}
+.seat{position:relative;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:rgba(12,6,24,.62);box-shadow:inset 0 0 0 2px rgba(255,255,255,.5)}
+.seat svg{width:24px;height:24px;color:#fff}
+.seat.talk{box-shadow:inset 0 0 0 3px var(--sun)}
+.seat.talk svg{color:var(--sun)}
+.seat.talk::after{content:"";position:absolute;inset:0;border-radius:50%;box-shadow:0 0 0 3px var(--sun);animation:wave 1.4s ease-out infinite}
+@keyframes wave{from{opacity:.9;transform:scale(1)}to{opacity:0;transform:scale(1.55)}}
+.themes{display:flex;justify-content:center;gap:4px;margin-top:16px}
+.themes button{padding:6px;border:0;background:none;cursor:pointer;border-radius:50%}
+.themes img{width:44px;height:44px;border-radius:50%;object-fit:cover;object-position:50% 12%;box-shadow:0 0 0 2px var(--line)}
+.themes [aria-pressed=true] img{box-shadow:0 0 0 3px var(--ink),0 0 0 6px var(--sun)}
+.say{margin-top:8px;text-align:center;color:var(--soft);font-size:15px}
+
+.games{padding:76px 0;background:var(--raise)}
+.games p{margin-top:12px;color:var(--soft);max-width:36em}
+.row{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:34px}
+.row img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:22px;transition:transform .25s}
+.row .wide{grid-column:span 2;height:100%;aspect-ratio:auto}
+@media(hover:hover){.row img:hover{transform:translateY(-6px)}}
+
+.more{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;padding-top:84px;padding-bottom:84px}
+.more li{padding:18px 0;border-bottom:1px solid var(--line)}
+.more li:first-child{padding-top:4px}
+.more li:last-child{border:0}
+.more b{display:block;font-size:20px}
+.more span{color:var(--soft)}
+
+.last{padding:76px 0 84px;background:linear-gradient(180deg,#5a13c9,#3a0c8c)}
+.last .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.last li{position:relative;padding-left:26px;margin-top:14px;color:#efe5ff}
+.new li::before{content:"";position:absolute;left:2px;top:.62em;width:9px;height:9px;border-radius:3px;background:var(--sun)}
+.how ol{counter-reset:n}
+.how li{counter-increment:n;padding-left:40px}
+.how li::before{content:counter(n);position:absolute;left:0;top:0;width:27px;height:27px;border-radius:50%;background:#fff;color:#3a0c8c;font-weight:800;font-size:15px;line-height:27px;text-align:center}
+.how .btn{margin-top:32px}
+.ios .how{display:none}
+.ver{color:#dcc8ff;margin-top:8px}
+
+footer{padding:30px 0 calc(30px + env(safe-area-inset-bottom));color:var(--soft);font-size:15px}
+
+@media(max-width:860px){
+  .hero{grid-template-columns:minmax(0,1fr);gap:46px;padding-top:12px;padding-bottom:60px}
+  .get .btn{width:100%}
+  .more,.last .wrap{grid-template-columns:minmax(0,1fr);gap:34px}
+  .more{padding-top:60px;padding-bottom:60px}
+  .games{padding:58px 0}
+  .row{grid-template-columns:repeat(2,1fr);gap:12px}
+  .row img{border-radius:18px}
+  .row .wide{height:auto;aspect-ratio:16/9}
+  .how .btn{width:100%}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mic" viewBox="0 0 24 24"><rect x="8.5" y="2.5" width="7" height="12" rx="3.5" fill="currentColor"/><path d="M5 11.5a7 7 0 0 0 14 0M12 18.5V22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol><symbol id="down" viewBox="0 0 24 24"><path d="M12 3v11m0 0 5-5m-5 5L7 9M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
+
+<header><div class="wrap"><img src="img/app_logo.webp" alt="" width="42" height="42">Mewolf</div></header>
+
+<main>
+  <section class="wrap hero">
+    <div>
+      <h1>Take a seat. Start talking.</h1>
+      <p class="lead">Mewolf is live voice rooms with games, gifts and friends. Walk into a room, pick up the mic, or just listen.</p>
+      <div class="get">
+        <a class="btn" data-apk href="#"><svg aria-hidden="true"><use href="#down"/></svg>Download for Android</a>
+        <p class="note">Free. No sign-in needed to download. <span data-version></span></p>
+      </div>
+      <p class="soon">The iPhone app is coming soon. Mewolf is on Android right now.</p>
+    </div>
+    <div class="room">
+      <div class="stage" id="stage"><div class="seats" id="seats" aria-hidden="true"></div></div>
+      <div class="themes" id="themes" role="group" aria-label="Room themes"></div>
+      <p class="say" id="say" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="games"><div class="wrap">
+    <h2>Play while you talk</h2>
+    <p>Start a game with the people in your room, or play from Home with friends anywhere.</p>
+    <div class="row">
+      <img class="wide" src="img/game_thumb_jackaroo.webp" alt="Jackaroo" loading="lazy">
+      <img src="img/game_thumb_chess.webp" alt="Chess Battle" loading="lazy">
+      <img src="img/game_thumb_soccer.webp" alt="Soccer" loading="lazy">
+      <img src="img/game_thumb_carrom.webp" alt="Carrom" loading="lazy">
+      <img src="img/game_thumb_draw.webp" alt="Guess My Drawing" loading="lazy">
+      <img src="img/game_thumb_turf.webp" alt="Turf War" loading="lazy">
+      <img src="img/game_thumb_ttt.webp" alt="Tic Tac Toe" loading="lazy">
+    </div>
+  </div></section>
+
+  <section class="wrap more">
+    <h2>Your people, in one place</h2>
+    <ul>
+      <li><b>Families</b><span>Create or join a family, chat together and climb the weekly ranking.</span></li>
+      <li><b>Gifts</b><span>Send animated gifts that play across the whole room.</span></li>
+      <li><b>BFF tags and couple rings</b><span>Show your bond right on the seats.</span></li>
+      <li><b>Moments and chats</b><span>Share photos and short videos, or talk one to one.</span></li>
+    </ul>
+  </section>
+
+  <section class="last"><div class="wrap">
+    <div class="new"><h2>What’s new</h2><p class="ver" data-version></p><ul id="news"></ul></div>
+    <div class="how"><h2>How to install</h2>
+      <ol><li>Tap Download and wait for the file.</li><li>Open the file from your notifications or Downloads.</li><li>If Android asks, allow installs from your browser, then tap Install.</li></ol>
+      <a class="btn" data-apk href="#"><svg aria-hidden="true"><use href="#down"/></svg>Download for Android</a>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap">© 2026 Mewolf · <a href="privacy.html" style="color:inherit">Privacy policy</a></div></footer>
+
+<script>
+// The same file the app reads for updates: change it once and page, button and app agree.
+var FIRST = /*RELEASE*/{"version":"2.0.42","highlights":["Room themes: Sapphire Hall, Sakura Terrace, Enchanted Forest, Lantern Night and Haunted Gate","Entrances: a new ribbon look when someone enters the room","New Friends and Visitors page with swipe, search and new visitor notices","Home: new round tiles, a clean white background and the Leaderboard cards at the top","Online Users: a clean list that shows where everyone is, with a small lock for locked rooms","Inventory: a new look, and every item opens in a preview","Notifications: many messages from one person stay in one banner","Invite a friend and get 5,000 wolf coins","A new popup at the end of every game","Chowk Cricket: turn single sounds off, and everybody in the lobby can invite friends","PK: seats without the coloured ring","Updates: Mewolf restarts only when you tap Restart","More fixes and improvements"],"apk":{"version":"2.0.42","min":"2.0.41"}}/*END*/;
+function show(r) {
+  var v = (r.apk && r.apk.version) || r.version;
+  document.querySelectorAll('[data-apk]').forEach(function (a) { a.href = 'https://github.com/royalgit5/mewolf-app/releases/download/v' + v + '/Mewolf-v' + v + '.apk'; });
+  document.querySelectorAll('[data-version]').forEach(function (e) { e.textContent = 'Version ' + v; });
+  var ul = document.getElementById('news'); ul.textContent = '';
+  (r.highlights || []).slice(0, 6).forEach(function (t) { var li = document.createElement('li'); li.textContent = t; ul.appendChild(li); });
+}
+show(FIRST);
+if (location.protocol !== 'file:') fetch('app-release.json', { cache: 'no-cache' }).then(function (a) { return a.ok ? a.json() : null; }).then(function (r) { if (r) show(r); }).catch(function () {});
+
+var ua = navigator.userAgent;
+if (/iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) document.documentElement.classList.add('ios');
+
+var THEMES = [['theme_sunset', 'Sunset'], ['theme_ocean', 'Ocean'], ['theme_palace', 'Royal Palace'], ['theme_lunar', 'Lunar'], ['theme_midnight', 'Midnight']];
+var stage = document.getElementById('stage'), box = document.getElementById('themes'), say = document.getElementById('say');
+var pics = THEMES.map(function (t, i) { var im = new Image(); im.alt = ''; im.src = (window.PICS && PICS[t[0]]) || 'img/' + t[0] + '.webp'; stage.insertBefore(im, stage.firstChild); return im; });
+var buttons = THEMES.map(function (t, i) { var b = document.createElement('button'), im = new Image(); im.src = pics[i].src; im.alt = t[1]; b.type = 'button'; b.appendChild(im); b.onclick = function () { pick(i); }; box.appendChild(b); return b; });
+function pick(n) { pics.forEach(function (p, i) { p.classList.toggle('on', i === n); }); buttons.forEach(function (b, i) { b.setAttribute('aria-pressed', i === n); }); say.textContent = THEMES[n][1] + ' room theme'; }
+pick(0);
+
+var seats = document.getElementById('seats'), all = [];
+for (var i = 0; i < 8; i++) { var s = document.createElement('div'); s.className = 'seat'; s.innerHTML = '<svg><use href="#mic"/></svg>'; seats.appendChild(s); all.push(s); }
+var turns = [[1], [1, 6], [6], [3], [3, 4], [0], [5, 2], [7]], turn = 0;
+function talk() { all.forEach(function (s, i) { s.classList.toggle('talk', turns[turn].indexOf(i) >= 0); }); turn = (turn + 1) % turns.length; }
+talk(); if (!matchMedia('(prefers-reduced-motion:reduce)').matches) setInterval(function () { if (!document.hidden) talk(); }, 1900);
+</script>
+</body>
+</html>
