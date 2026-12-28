@@ -1,17 +1,27 @@
 {
-  "version": "2.0.43",
-  "date": "2026-12-27",
+  "version": "2.0.44",
+  "date": "2026-12-28",
   "highlights": [
-    "Jackaroo: your whole hand is thrown only when none of its cards can be played any more. Otherwise just one card goes",
-    "Chowk Cricket: when a wicket falls and nobody new is left, the batters who are not out come back to bat",
-    "Mewolf has a new home: mewolf.in",
+    "New gifts, entrances, frames, room themes, reactions and stickers can now come to you without a new app",
+    "A light blue notice on Home tells you when something new is ready. Tap View to see it",
+    "What’s New shows every new item with its name and picture",
     "More fixes and improvements"
   ],
   "apk": {
-    "version": "2.0.43",
+    "version": "2.0.44",
     "min": "2.0.43"
   },
   "history": [
+    {
+      "version": "2.0.43",
+      "date": "2026-12-27",
+      "highlights": [
+        "Jackaroo: your whole hand is thrown only when none of its cards can be played any more. Otherwise just one card goes",
+        "Chowk Cricket: when a wicket falls and nobody new is left, the batters who are not out come back to bat",
+        "Mewolf has a new home: mewolf.in",
+        "More fixes and improvements"
+      ]
+    },
     {
       "version": "2.0.42",
       "date": "2026-12-27",
