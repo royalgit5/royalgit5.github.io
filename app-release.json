@@ -1,21 +1,38 @@
 {
-  "version": "2.0.46",
+  "version": "2.0.47",
   "date": "2026-12-29",
   "highlights": [
-    "Jackaroo has a new look: new cards, menu, loading screen and sounds, the same at Home and in rooms",
-    "The message with a big gift now works everywhere: auction rooms, family chat, chats and profiles, and also for all users or all seats",
-    "Contributors in a room have three tabs: Daily, Weekly and Total, counted in wolf coins",
-    "Ranking is now called Leaderboard, with a photo in every row and a cleaner list",
-    "The gift combo bar shows the photo of the person who sends",
-    "People who already sit can be invited to another empty seat",
-    "The room announcement has a new look",
+    "Daily Login: open Mewolf every day for a bigger reward. Day 7 opens a Mystery Box",
+    "Invite a friend and get 200,000 wolf coins, for up to 3 friends a day",
+    "Rejoin: if your phone or the app closes during a game, you can come back to it",
+    "Communities have a leader, admins, levels, voice notes, stickers and support calls for PK and gifting",
+    "Report people, messages and comments, and choose the match when it is about a game",
+    "Gift messages and Snow Drops also show while you play. You can turn this off in Settings",
+    "Online Users: tap a row to go straight to the room, tap the photo for the profile",
+    "YouTube songs play in a small window above the room chat",
+    "Settings has a new part for your account: Terms, privacy, support and Delete account",
+    "Gold now comes from Daily Login, tasks, games and gifts. Wolf coins can no longer be changed into gold",
     "More fixes and improvements"
   ],
   "apk": {
-    "version": "2.0.46",
+    "version": "2.0.47",
     "min": "2.0.43"
   },
   "history": [
+    {
+      "version": "2.0.46",
+      "date": "2026-12-29",
+      "highlights": [
+        "Jackaroo has a new look: new cards, menu, loading screen and sounds, the same at Home and in rooms",
+        "The message with a big gift now works everywhere: auction rooms, family chat, chats and profiles, and also for all users or all seats",
+        "Contributors in a room have three tabs: Daily, Weekly and Total, counted in wolf coins",
+        "Ranking is now called Leaderboard, with a photo in every row and a cleaner list",
+        "The gift combo bar shows the photo of the person who sends",
+        "People who already sit can be invited to another empty seat",
+        "The room announcement has a new look",
+        "More fixes and improvements"
+      ]
+    },
     {
       "version": "2.0.45",
       "date": "2026-12-28",
