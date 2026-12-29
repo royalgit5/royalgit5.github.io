@@ -1,22 +1,36 @@
 {
-  "version": "2.0.45",
-  "date": "2026-12-28",
+  "version": "2.0.46",
+  "date": "2026-12-29",
   "highlights": [
-    "Auction rooms have a new look: the bidding sofa in the middle, new chests and the three highest bidders",
-    "A room from level 6 can have a Co-Owner. The owner chooses them in Room Users",
-    "Room announcement: write it in Room settings, and everybody sees it when they come in",
-    "Chess, Chowk Cricket, Tic Tac Toe and Soccer show who is watching, with photo and name",
-    "Carrom, Chess, Tic Tac Toe and Soccer in rooms have clear name boxes, and you see at once whose turn it is",
-    "Jackaroo: clearer marbles, and FINISH on every card that brings a marble home",
-    "Online users: see who is in a voice or video room, swipe between the tabs and pull to refresh",
-    "Settings has a new look",
+    "Jackaroo has a new look: new cards, menu, loading screen and sounds, the same at Home and in rooms",
+    "The message with a big gift now works everywhere: auction rooms, family chat, chats and profiles, and also for all users or all seats",
+    "Contributors in a room have three tabs: Daily, Weekly and Total, counted in wolf coins",
+    "Ranking is now called Leaderboard, with a photo in every row and a cleaner list",
+    "The gift combo bar shows the photo of the person who sends",
+    "People who already sit can be invited to another empty seat",
+    "The room announcement has a new look",
     "More fixes and improvements"
   ],
   "apk": {
-    "version": "2.0.45",
+    "version": "2.0.46",
     "min": "2.0.43"
   },
   "history": [
+    {
+      "version": "2.0.45",
+      "date": "2026-12-28",
+      "highlights": [
+        "Auction rooms have a new look: the bidding sofa in the middle, new chests and the three highest bidders",
+        "A room from level 6 can have a Co-Owner. The owner chooses them in Room Users",
+        "Room announcement: write it in Room settings, and everybody sees it when they come in",
+        "Chess, Chowk Cricket, Tic Tac Toe and Soccer show who is watching, with photo and name",
+        "Carrom, Chess, Tic Tac Toe and Soccer in rooms have clear name boxes, and you see at once whose turn it is",
+        "Jackaroo: clearer marbles, and FINISH on every card that brings a marble home",
+        "Online users: see who is in a voice or video room, swipe between the tabs and pull to refresh",
+        "Settings has a new look",
+        "More fixes and improvements"
+      ]
+    },
     {
       "version": "2.0.44",
       "date": "2026-12-28",
