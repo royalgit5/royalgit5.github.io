@@ -1,23 +1,50 @@
 {
-  "version": "2.0.49",
-  "date": "2026-12-30",
+  "version": "2.0.50",
+  "date": "2026-12-31",
   "highlights": [
-    "Updates now download and install inside the app",
-    "Rooms open complete, together with your entrance",
-    "Rooms no longer close by themselves after the screen was off",
-    "Voice in games connects reliably and comes back by itself",
-    "Going back to Home is instant and clean",
-    "Chowk Cricket: the strike changes on runs like in real cricket, and the last batter plays on alone",
-    "Chowk Cricket: Man of the Match, and live batting and bowling figures",
-    "Game lobbies: see who is waiting in a lobby and tap to take a free seat",
-    "Softer snowfall on Home",
-    "More fixes and improvements"
+    "A new Happy New Year 2027 look on Home, with a flip clock and fireworks",
+    "Change your seat, ask to swap seats, or exit from game lobbies, at Home and in rooms",
+    "Send videos in your chats",
+    "Add a poll to your Moment and vote live",
+    "Delete your own comment on Moments, with 10 seconds to undo",
+    "Give anyone a private nickname that only you see. When you tag them, everyone sees it",
+    "Tap a photo in a chat or family chat to open the profile card and send a gift right there",
+    "Tags now show next to names in Chats",
+    "The Family box has a softer colour and a bell to mute its notifications",
+    "See Owned Room and Joined Rooms on profiles",
+    "Send a gift to yourself from your own profile",
+    "Couple / BFF Home is open to every visitor",
+    "End a couple from My couple rings",
+    "The top 3 photos in a room now show today's top gifters",
+    "Unjoin a room and it leaves your Joined and Following lists",
+    "Room invites wait in your chat until they expire",
+    "Blocked users in a room are shown only to its owner and admins",
+    "New dark colours for Room and Family on the Leaderboard",
+    "Smaller, neater gift notifications, two at a time",
+    "New items are put on by themselves only the first time you get them",
+    "The app uses less memory"
   ],
   "apk": {
-    "version": "2.0.49",
+    "version": "2.0.50",
     "min": "2.0.43"
   },
   "history": [
+    {
+      "version": "2.0.49",
+      "date": "2026-12-30",
+      "highlights": [
+        "Updates now download and install inside the app",
+        "Rooms open complete, together with your entrance",
+        "Rooms no longer close by themselves after the screen was off",
+        "Voice in games connects reliably and comes back by itself",
+        "Going back to Home is instant and clean",
+        "Chowk Cricket: the strike changes on runs like in real cricket, and the last batter plays on alone",
+        "Chowk Cricket: Man of the Match, and live batting and bowling figures",
+        "Game lobbies: see who is waiting in a lobby and tap to take a free seat",
+        "Softer snowfall on Home",
+        "More fixes and improvements"
+      ]
+    },
     {
       "version": "2.0.48",
       "date": "2026-12-30",
