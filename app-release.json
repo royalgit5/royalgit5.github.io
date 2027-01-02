@@ -1,28 +1,47 @@
 {
-  "version": "2.0.52",
-  "date": "2027-01-02",
+  "version": "2.0.53",
+  "date": "2027-01-03",
   "highlights": [
-    "Family is now Territory: a camp that grows into a castle, with a King, a Queen and a Journey map",
-    "Four new weekly chests: Forest, Ice, Night and Royal",
-    "Charm is now Aura, with new level icons: Paw, Fang, Moon and Alpha",
-    "New names across the app: Soulmates, Inner Circles, Shields, Spotlight, Patron Level and room Vibe",
-    "Short hints on your first visit to Territory. You can skip them",
-    "A new winner popup and result card for PK, and the winners can share it to Moments",
-    "A fresh look for Turf War",
-    "Chats: hold a chat to pin, archive, delete or block, with undo",
-    "Your Pages can be shared as Moments, and comments on Moments can be liked",
-    "See since when you are friends",
-    "Talk in every game lobby and watch more games live",
-    "Jackaroo has two modes: K Kill and Normal",
-    "Game stats and titles on profiles",
+    "A fresh start: every Territory begins again at level 1",
+    "Your Territory chat is now a living forest that changes from morning to night. Pull the chat up or down",
+    "New lands on the Journey map, each with its own look and story",
+    "New Territory roles: Chief, Guardian, Captain and Ranger",
+    "Journey Game: five games, a new one every day",
+    "Territory sounds that you can switch on or off",
+    "Rooms: turn gift animations on or off from the 3 dots",
+    "Rooms: colourful buttons for Music, Room type, Games and PK",
+    "Snow Drops now fall behind your game, so you can play in peace",
+    "Carrom: 20 seconds for every turn",
+    "Chats: a campfire look for your Territory and a new blue look for Communities",
+    "Pages: see who likes and follows your books, and Listen now reads line by line",
     "More fixes and improvements"
   ],
   "apk": {
-    "version": "2.0.52",
+    "version": "2.0.53",
     "min": "2.0.50",
-    "sha256": "e8302ea496391c133ef5ff6364f932a9611a25cceb9e18d175f197530973e1d2"
+    "sha256": "8f1ce70230aa9faea0429fa7cc8832720eee4e58d0d43e0de262f6a54736d708"
   },
   "history": [
+    {
+      "version": "2.0.52",
+      "date": "2027-01-02",
+      "highlights": [
+        "Family is now Territory: a camp that grows into a castle, with a King, a Queen and a Journey map",
+        "Four new weekly chests: Forest, Ice, Night and Royal",
+        "Charm is now Aura, with new level icons: Paw, Fang, Moon and Alpha",
+        "New names across the app: Soulmates, Inner Circles, Shields, Spotlight, Patron Level and room Vibe",
+        "Short hints on your first visit to Territory. You can skip them",
+        "A new winner popup and result card for PK, and the winners can share it to Moments",
+        "A fresh look for Turf War",
+        "Chats: hold a chat to pin, archive, delete or block, with undo",
+        "Your Pages can be shared as Moments, and comments on Moments can be liked",
+        "See since when you are friends",
+        "Talk in every game lobby and watch more games live",
+        "Jackaroo has two modes: K Kill and Normal",
+        "Game stats and titles on profiles",
+        "More fixes and improvements"
+      ]
+    },
     {
       "version": "2.0.51",
       "date": "2027-01-01",
